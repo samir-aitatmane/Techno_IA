@@ -1,6 +1,6 @@
 # Les maths de l'IA, pas à pas
 
-Une plateforme en français pour apprendre les mathématiques de l'intelligence artificielle, de l'image racontée à un enfant jusqu'au niveau master 2.
+Une plateforme en français pour apprendre les mathématiques de l'intelligence artificielle.
 
 ![Aperçu du site](img/apercu.png)
 
