@@ -1,83 +1,115 @@
 # Les maths de l'IA, pas à pas
 
-Une plateforme en français pour apprendre les mathématiques de l'intelligence artificielle, de l'image racontée à un enfant jusqu'au niveau master 2.
+Plateforme interactive en français pour comprendre, manipuler et démontrer les mathématiques de l'intelligence artificielle, de l'intuition jusqu'au niveau master 2.
 
-![Aperçu du site](img/apercu.png)
+![Aperçu de la plateforme](img/apercu.png)
 
-## Ce qu'on y fait
+## Présentation
 
-Chaque chapitre se parcourt en quatre gestes, puis donne accès au cours complet.
+J'ai créé ce projet à partir d'un constat : les cours de mathématiques pour l'IA sont souvent soit trop simplifiés, soit difficiles d'accès. J'ai voulu réunir les deux approches. Chaque notion part d'une image qu'un enfant peut comprendre, puis avance jusqu'à la définition rigoureuse et à la démonstration.
 
-| Onglet | Ce que fait l'élève |
-| --- | --- |
-| Comprendre | lit une image simple et une formule expliquée en mots |
-| Manipuler | règle un labo visuel pour réussir une mission |
-| Démontrer | construit la preuve en choisissant chaque étape |
-| Se tester | répond à quatre questions |
-| Cours complet | lit le chapitre détaillé, avec preuves et exercices |
+Mon parti pris est que l'on retient mieux ce que l'on a manipulé et démontré soi-même. La plateforme fait donc agir l'apprenant à chaque étape.
 
-Il y a 16 chapitres et 15 labos : matrices, rétropropagation, Bayes, entropie, descente de gradient, sur-apprentissage, régression, réseau de neurones entraîné en direct, attention, k-means, processus gaussiens, diffusion, renforcement, mot suivant et confidentialité.
+## Démarche pédagogique
 
-La progression est gardée dans le navigateur de chacun. Aucun compte, aucun serveur, aucune donnée envoyée.
+J'ai organisé chaque chapitre en cinq temps :
 
-## Ouvrir le site
+| Étape           | Objectif                                                                        |
+| --------------- | ------------------------------------------------------------------------------- |
+| **Comprendre**  | Saisir l'idée grâce à une image simple et à une formule expliquée avec des mots |
+| **Manipuler**   | Expérimenter dans un labo visuel, avec une mission à réussir                    |
+| **Démontrer**   | Construire la preuve en choisissant chaque étape du raisonnement                |
+| **Se tester**   | Vérifier ses acquis avec quatre questions commentées                            |
+| **Approfondir** | Lire le cours complet : définitions, preuves, exemples calculés et exercices    |
 
-Ouvre `index.html` dans un navigateur. Il n'y a rien à installer et cela fonctionne hors ligne.
+## Contenu
 
-## Le mettre en ligne avec GitHub Pages
+Le projet comprend 16 chapitres, 15 labos interactifs, 15 démonstrations guidées, 60 questions et un cours complet de 123 pages au format PDF.
 
-1. Crée un dépôt sur GitHub et envoie-y tout le contenu de ce dossier, avec `index.html` à la racine.
-2. Va dans **Settings**, puis **Pages**.
-3. Sous **Build and deployment**, choisis **Deploy from a branch**, la branche `main` et le dossier `/ (root)`.
-4. Enregistre. Au bout de quelques minutes, le site est à l'adresse `https://TON-NOM.github.io/NOM-DU-DEPOT/`.
+| Partie                   | Chapitres                                                                                                      |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| **Les outils**           | Algèbre linéaire, calcul différentiel, probabilités, théorie de l'information                                  |
+| **Apprendre**            | Optimisation, théorie de l'apprentissage, modèles linéaires et noyaux                                          |
+| **Les réseaux**          | Réseaux de neurones, architectures et attention                                                                |
+| **Les grandes familles** | Apprentissage non supervisé, inférence bayésienne, modèles génératifs, renforcement, grands modèles de langage |
+| **Aller plus loin**      | Exercices corrigés, IA juste, robuste et compréhensible                                                        |
 
-Avec un compte gratuit, le dépôt doit être public pour utiliser GitHub Pages.
+### Quelques labos
 
-En ligne de commande, depuis ce dossier :
+- **Réseau de neurones** : entraîner un réseau en direct et observer sa frontière de décision se former.
+- **Descente de gradient** : régler le pas et l'inertie pour atteindre le fond d'une vallée.
+- **Attention** : visualiser quels mots s'écoutent dans une phrase.
+- **Diffusion** : transformer un nuage de bruit en dessin.
+- **Renforcement** : propager la valeur d'un trésor dans une grille.
+- **Confidentialité différentielle** : mesurer le compromis entre secret et précision.
+
+## Public visé
+
+- Les étudiants de licence et de master en mathématiques, informatique ou science des données.
+- Les enseignants qui cherchent des supports visuels.
+- Les curieux, qui peuvent suivre les images et les labos sans prérequis.
+
+Les démonstrations supposent un niveau de licence scientifique.
+
+## Choix techniques
+
+J'ai développé la plateforme en HTML, CSS et JavaScript, sans framework ni étape de compilation. J'ai retenu quatre principes :
+
+- **Légèreté** : le site est statique et fonctionne hors ligne.
+- **Respect de la vie privée** : il n'y a ni compte ni collecte de données. La progression reste dans le navigateur.
+- **Accessibilité** : l'interface s'adapte au téléphone et aux thèmes clair et sombre, et utilise une police conçue pour la lisibilité.
+- **Transparence** : les calculs des labos sont écrits dans le code du projet et peuvent être lus et modifiés.
+
+Les formules sont affichées avec KaTeX. Les programmes d'accompagnement utilisent Python et NumPy.
+
+## Utilisation
+
+Il suffit d'ouvrir `index.html` dans un navigateur récent. Aucune installation n'est nécessaire.
+
+Les programmes du dossier `python/` demandent NumPy :
 
 ```bash
-git init -b main
-git add .
-git commit -m "Première version"
-git remote add origin https://github.com/TON-NOM/NOM-DU-DEPOT.git
-git push -u origin main
+pip install numpy
+python python/reseau_spirales.py
 ```
 
-## Organisation
+## Structure du projet
 
 ```text
-index.html            page unique
-css/style.css         apparence : cahier Seyès et tableau vert, thèmes clair et sombre
-js/contenu.js         images, formules, démonstrations guidées et quiz
-js/outils.js          curseurs, canvas, hasard à graine, algèbre
-js/labos/             les labos, un objet par chapitre
-js/app.js             navigation, progression, affichage
-cours/chNN.js         texte complet de chaque chapitre
-cours-complet.pdf     le cours en 123 pages
-python/               quatre programmes à exécuter (NumPy)
-outils/verifier.py    test automatique de toutes les pages
-vendor/katex/         affichage des formules
-polices/              polices de caractères
+index.html            page principale
+css/                  apparence de la plateforme
+js/contenu.js         images, formules, démonstrations et quiz
+js/labos/             labos interactifs
+js/outils.js          fonctions communes aux labos
+js/app.js             navigation et progression
+cours/                texte complet des chapitres
+cours-complet.pdf     cours au format PDF
+python/               programmes d'accompagnement
+outils/verifier.py    vérification automatique des pages
+polices/, vendor/     polices et bibliothèque d'affichage des formules
 ```
 
-## Modifier le contenu
+## Qualité et limites
 
-**Une démonstration ou un quiz** se change dans `js/contenu.js`. Les formules s'écrivent en TeX, entre `$...$`. À chaque étape, `bon` est la bonne réponse et `faux` la liste des mauvaises. L'ordre est mélangé à l'affichage.
+J'ai mis en place un script qui parcourt les pages, déroule chaque démonstration, répond à chaque quiz et signale les erreurs techniques.
 
-**Un labo** est un objet `LABOS[n]` avec un `titre`, une `mission` et une fonction `creer(zone, reussi)`. Elle remplit `zone` et appelle `reussi()` quand la mission est accomplie.
+Quelques points restent à connaître :
 
-Après une modification, lance `python outils/verifier.py`.
+- Les démonstrations n'ont pas encore fait l'objet d'une relecture universitaire.
+- Certaines preuves avancées sont présentées sous forme d'esquisse, et signalées comme telles.
+- Les références bibliographiques sont à vérifier avant toute citation.
+- Dans le labo sur l'attention, les vecteurs sont choisis à la main. Dans celui sur la diffusion, le bruit est calculé exactement au lieu d'être appris.
 
-## Limites
+Toute remarque ou correction est la bienvenue.
 
-- Les démonstrations n'ont pas été relues par un enseignant. Si tu trouves une erreur, ouvre une *issue*.
-- Certaines preuves avancées sont seulement esquissées, et signalées comme telles.
-- Les références du cours ont été écrites de mémoire : vérifie-les avant de les citer.
-- Dans les labos sur l'attention et la diffusion, les vecteurs ou le bruit sont fournis, et non appris. Le site le précise.
-- Le texte et le code ont été écrits avec l'aide de Claude, une IA d'Anthropic.
+## Évolutions envisagées
 
-## Licences
+- Faire relire les démonstrations par des enseignants.
+- Ajouter des labos sur la convolution, les noyaux et la causalité.
+- Proposer davantage d'exercices guidés.
+- Traduire la plateforme en anglais.
 
-KaTeX est sous licence MIT (`vendor/katex/LICENSE`). Les polices Playwrite FR Moderne et Atkinson Hyperlegible ont leurs licences dans `polices/`.
+## Composants tiers
 
-La licence du cours et du code n'est pas encore choisie. Sans fichier `LICENSE`, les autres peuvent lire ce projet, mais pas le réutiliser librement.
+- [KaTeX](https://katex.org), sous licence MIT.
+- Playwrite FR Moderne et Atkinson Hyperlegible, dont les licences figurent dans `polices/`.
