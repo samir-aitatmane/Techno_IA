@@ -2,7 +2,7 @@
 // Texte du cours en HTML. Les formules sont en TeX dans <span class="tex">.
 window.COURS = window.COURS || {};
 window.COURS[0] = String.raw`
-<p>Chaque notion se lit en deux étages. <strong>L’image</strong> l’explique comme à un enfant. <strong>Les maths</strong> donnent la définition exacte, puis la preuve ou le calcul. Si un calcul te bloque, garde l’image, continue, et reviens-y plus tard.</p>
+<p>Chaque notion se lit en deux étages. <strong>L’image</strong> l’explique avec une situation concrète. <strong>Les maths</strong> donnent la définition exacte, puis la preuve ou le calcul. Si un calcul te bloque, garde l’image, continue, et reviens-y plus tard.</p>
 <p>Le cours suppose une licence de maths ou d’informatique pour les preuves. Les images, elles, ne supposent rien.</p>
 <div class="defile"><table>
 

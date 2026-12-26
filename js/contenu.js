@@ -208,7 +208,7 @@ const CHAPITRES = {
   },
   10: {
     nom: 'Apprentissage non supervisé', sous: 'Ranger sans qu’on te dise comment',
-    image: ['Tu veux photographier un poisson plat. De face, on ne voit qu’un trait. De profil, on voit tout. L’analyse en composantes principales trouve le meilleur angle de photo.', 'On place des maîtresses dans la cour. Chaque enfant va vers la plus proche, puis chaque maîtresse se met au milieu de son groupe. On recommence jusqu’à ce que plus personne ne bouge.'],
+    image: ['Tu veux photographier un poisson plat. De face, on ne voit qu’un trait. De profil, on voit tout. L’analyse en composantes principales trouve le meilleur angle de photo.', 'On place des maîtresses dans la cour. Chaque élève va vers la plus proche, puis chaque maîtresse se met au milieu de son groupe. On recommence jusqu’à ce que plus personne ne bouge.'],
     idee: [R`J=\sum_i\|x_i-\mu_{c_i}\|^2`, 'Le coût est la somme des distances au carré entre chaque point et le centre de son groupe.'],
     mots: [['Centre', 'la moyenne d’un groupe'], ['Composante principale', 'la direction où les données s’étalent le plus'], ['Variable cachée', 'l’information qu’on ne voit pas mais qu’on devine']],
     demo: {
@@ -270,8 +270,8 @@ const CHAPITRES = {
     ]
   },
   13: {
-    nom: 'Apprentissage par renforcement', sous: 'Apprendre avec des bonbons',
-    image: ['Un chiot essaie des choses. Parfois il reçoit un biscuit, parfois rien. Il doit deviner quelles actions mènent aux biscuits, même longtemps après.', 'La valeur d’une case du jeu, c’est le bonbon de la case plus la valeur de la case suivante, un peu diminuée. La bonne nouvelle remonte de case en case, comme une rumeur.'],
+    nom: 'Apprentissage par renforcement', sous: 'Apprendre par l’essai et la récompense',
+    image: ['Un chiot essaie des choses. Parfois il reçoit un biscuit, parfois rien. Il doit deviner quelles actions mènent aux biscuits, même longtemps après.', 'La valeur d’une case du jeu, c’est la récompense de la case plus la valeur de la case suivante, un peu diminuée. La bonne nouvelle remonte de case en case, comme une rumeur.'],
     idee: [R`V(s)=\max_a\big[r(s,a)+\gamma V(s')\big]`, 'Valeur d’ici = meilleure récompense tout de suite + un peu moins que la valeur d’après.'],
     mots: [['Politique', 'la règle qui dit quoi faire dans chaque situation'], ['Escompte γ', 'la patience : combien vaut demain'], ['Exploration', 'essayer du nouveau pour ne rien rater']],
     demo: {

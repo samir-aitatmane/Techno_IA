@@ -1,12 +1,12 @@
 # Les maths de l'IA, pas à pas
 
-Plateforme interactive en français pour comprendre, manipuler et démontrer les mathématiques de l'intelligence artificielle, de l'intuition jusqu'au niveau master 2.
+Plateforme interactive en français pour comprendre, manipuler et démontrer les mathématiques de l'intelligence artificielle.
 
 ![Aperçu de la plateforme](img/apercu.png)
 
 ## Présentation
 
-J'ai créé ce projet à partir d'un constat : les cours de mathématiques pour l'IA sont souvent soit trop simplifiés, soit difficiles d'accès. J'ai voulu réunir les deux approches. Chaque notion part d'une image qu'un enfant peut comprendre, puis avance jusqu'à la définition rigoureuse et à la démonstration.
+J'ai créé ce projet à partir d'un constat : les cours de mathématiques pour l'IA sont souvent soit trop simplifiés, soit difficiles d'accès. J'ai voulu réunir les deux approches. Chaque notion part d'une image concrète, puis avance jusqu'à la définition rigoureuse et à la démonstration.
 
 Mon parti pris est que l'on retient mieux ce que l'on a manipulé et démontré soi-même. La plateforme fait donc agir l'apprenant à chaque étape.
 
@@ -45,7 +45,7 @@ Le projet comprend 16 chapitres, 15 labos interactifs, 15 démonstrations guidé
 
 ## Public visé
 
-- Les étudiants de licence et de master en mathématiques, informatique ou science des données.
+- Les étudiants en mathématiques, informatique ou science des données.
 - Les enseignants qui cherchent des supports visuels.
 - Les curieux, qui peuvent suivre les images et les labos sans prérequis.
 

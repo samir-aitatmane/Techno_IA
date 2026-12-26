@@ -9,11 +9,11 @@ window.COURS[10] = String.raw`
 <p><em>Preuve.</em> Le lagrangien vᵀCv − λ(vᵀv − 1) donne 2Cv = 2λv. La valeur atteinte est vᵀCv = λ, donc on prend la plus grande valeur propre. On recommence dans l’orthogonal pour les suivantes. ∎</p>
 <p>La part de variance expliquée par k axes est (λ₁ + … + λ<sub>k</sub>)/tr(C). Par Eckart-Young (1.4), c’est aussi la meilleure reconstruction linéaire de dimension k. En pratique, on calcule la SVD de X : λᵢ = σᵢ²/n.</p>
 <h3 id="s10-2">10.2 k-means</h3>
-<p><strong>L’image.</strong> On place k maîtresses dans la cour. Chaque enfant va vers la plus proche. Chaque maîtresse se met au milieu de son groupe. On recommence jusqu’à ce que plus personne ne bouge.</p>
+<p><strong>L’image.</strong> On place k maîtresses dans la cour. Chaque élève va vers la plus proche. Chaque maîtresse se met au milieu de son groupe. On recommence jusqu’à ce que plus personne ne bouge.</p>
 <p><span class="tex">J(c,\mu) = \sum_{i = 1}^{n}\| x_{i} - \mu_{c_{i}}\|^{2}</span></p>
 <p><strong>L’algorithme s’arrête toujours.</strong> Affecter au plus proche ne peut pas augmenter J. Prendre la moyenne non plus, car la moyenne minimise la somme des carrés. Le nombre d’affectations est fini. ∎ Mais le résultat peut n’être qu’un minimum local : on relance plusieurs fois.</p>
 <h3 id="s10-3">10.3 Mélange de gaussiennes et algorithme EM</h3>
-<p><strong>L’image.</strong> Des enfants de trois écoles sont mélangés dans un parc, sans uniforme. Tu devines l’école de chacun (« plutôt 70 % école A »), puis tu corriges ton portrait de chaque école, et ainsi de suite.</p>
+<p><strong>L’image.</strong> Des élèves de trois écoles sont mélangés dans un parc, sans uniforme. Tu devines l’école de chacun (« plutôt 70 % école A »), puis tu corriges ton portrait de chaque école, et ainsi de suite.</p>
 <p><strong>Les maths.</strong> p(x) = Σ<sub>k</sub> π<sub>k</sub> 𝒩(x; μ<sub>k</sub>, Σ<sub>k</sub>), avec une variable cachée z (le groupe). Pour toute loi q(z) :</p>
 <p><span class="tex">\log p_{\theta}(x) = \underset{\text{ELBO}(q,\theta)}{\overset{{\mathbb{E}}_{q}\left\lbrack \log\frac{p_{\theta}(x,z)}{q(z)} \right\rbrack}{\underbrace{}}} + \underset{\geq 0}{\overset{KL\left( q(z)\text{ }\|\text{ }p_{\theta}(z \mid x) \right)}{\underbrace{}}}</span></p>
 <p><em>Preuve.</em> On écrit log p(x) = log p(x, z) − log p(z|x), on ajoute et retranche log q(z), et on prend l’espérance sous q. ∎</p>
@@ -28,7 +28,7 @@ window.COURS[10] = String.raw`
 \end{aligned}</span></p>
 <p>Avec Σ<sub>k</sub> = εI et ε → 0, on retrouve k-means. L’ELBO revient au chapitre 12.</p>
 <h3 id="s10-4">10.4 Regroupement spectral</h3>
-<p><strong>L’image.</strong> Au lieu de regarder où sont les enfants, on regarde qui tient la main de qui.</p>
+<p><strong>L’image.</strong> Au lieu de regarder où sont les élèves, on regarde qui tient la main de qui.</p>
 <p>Soit A la matrice d’adjacence pondérée et D celle des degrés. Le laplacien L = D − A vérifie :</p>
 <p><span class="tex">f^{\top}Lf = \frac{1}{2}\sum_{i,j}^{}A_{ij}\left( f_{i} - f_{j} \right)^{2} \geq 0</span></p>
 <p>La multiplicité de la valeur propre 0 est le nombre de composantes connexes du graphe. On prend les vecteurs propres des plus petites valeurs propres comme nouvelles coordonnées, puis on applique k-means.</p>

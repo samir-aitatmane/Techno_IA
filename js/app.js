@@ -39,12 +39,12 @@
           <p><a class="bouton craie" href="#ch${prochain}">${nbFaits() ? `Reprendre au chapitre ${prochain}` : 'Commencer le chapitre 1'}</a></p></div>
         <div class="labo" id="labo-accueil"></div></div></section>
       <section class="cahier"><div class="large">
-        <h2 id="titre-methode">Quatre gestes par chapitre</h2>
-        <ol class="gestes"><li><b>Comprendre</b> avec une image, comme à un enfant.</li><li><b>Manipuler</b> un labo, avec une mission à réussir.</li><li><b>Démontrer</b> soi-même, une étape à la fois.</li><li><b>Se tester</b> avec quatre questions.</li></ol>
-        <p>Ensuite, le cours complet de niveau master 2 t’attend dans le dernier onglet.</p>
+        <h2 id="titre-methode">Quatre étapes par chapitre</h2>
+        <ol class="gestes"><li><b>Comprendre</b> l’idée grâce à une image concrète.</li><li><b>Manipuler</b> un labo interactif, avec un objectif à atteindre.</li><li><b>Démontrer</b> le résultat, une étape à la fois.</li><li><b>Se tester</b> avec quatre questions.</li></ol>
+        <p>Le dernier onglet donne accès au cours complet : définitions, démonstrations, exemples calculés et exercices.</p>
         <h2 id="parcours">Le parcours</h2>
         ${ETAGES.map(e => `<div class="etage"><h3>${e.nom}</h3><p>${e.phrase}</p><ul>${e.ch.map(n => { const c = CHAPITRES[n], t = taches(n), k = t.filter(v => fait(n, v)).length; return `<li><a href="#ch${n}"><span class="num">${n}</span><span class="nom">${c.nom}<small>${c.sous}</small></span><span class="pas" aria-label="${k} sur ${t.length} faits">${t.map(v => `<i class="${fait(n, v) ? 'fait' : ''}"></i>`).join('')}</span></a></li>`; }).join('')}</ul></div>`).join('')}
-        <h2>À toi de jouer, même sans le site</h2>
+        <h2>Ressources complémentaires</h2>
         <p>Le <a href="#cours0">mode d’emploi et les notations</a>, puis le <a href="#cours17">programme sur 12 semaines et les livres</a>.</p>
         <p class="discret">Ta progression reste dans ce navigateur. <button type="button" class="lien" id="effacer">Tout effacer</button></p>
       </div></section>`;

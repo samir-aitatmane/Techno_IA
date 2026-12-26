@@ -7,7 +7,7 @@ window.COURS[13] = String.raw`
 <p><strong>Les maths.</strong> Un MDP est (S, A, P, r, γ) : états, actions, transitions P(s′|s, a), récompense bornée r(s, a) et escompte γ ∈ [0, 1). Un biscuit demain vaut un peu moins qu’un biscuit aujourd’hui. Pour une politique π(a|s) :</p>
 <p><span class="tex">V^{\pi}(s) = {\mathbb{E}}_{\pi}\left\lbrack \sum_{t \geq 0}^{}\gamma^{t}r(s_{t},a_{t})\text{ }|\text{ }s_{0} = s \right\rbrack,\text{\quad\quad}Q^{\pi}(s,a) = r(s,a) + \gamma\text{ }{\mathbb{E}}_{s^{\prime} \sim P( \cdot |s,a)}\lbrack V^{\pi}(s^{\prime})\rbrack</span></p>
 <h3 id="s13-2">13.2 Équations de Bellman</h3>
-<p><strong>L’image.</strong> La valeur d’une case du jeu, c’est le bonbon de la case plus la valeur de la case suivante.</p>
+<p><strong>L’image.</strong> La valeur d’une case du jeu, c’est la récompense de la case plus la valeur de la case suivante.</p>
 <p><span class="tex">V^{\star}(s) = (\mathcal{T}V^{\star})(s),\text{\quad\quad}(\mathcal{T}V)(s) = \max_{a}\left\lbrack r(s,a) + \gamma\sum_{s^{\prime}}^{}P(s^{\prime} \mid s,a)V(s^{\prime}) \right\rbrack</span></p>
 <p><strong>Théorème.</strong> 𝓣 est une contraction de rapport γ pour la norme ‖·‖∞. Elle a donc un unique point fixe V*, et V<sub>k+1</sub> = 𝓣V<sub>k</sub> converge vers lui.</p>
 <p><em>Preuve.</em> Comme |max f − max g| ≤ max|f − g| :</p>

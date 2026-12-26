@@ -17,7 +17,7 @@ window.COURS[3] = String.raw`
 <p><span class="tex">{\mathbb{E}}\lbrack X\rbrack = {\mathbb{E}}\left\lbrack {\mathbb{E}}\lbrack X \mid Y\rbrack \right\rbrack,\text{\quad\quad}\operatorname{Var}(X) = {\mathbb{E}}\lbrack \operatorname{Var}(X \mid Y)\rbrack + \operatorname{Var}({\mathbb{E}}\lbrack X \mid Y\rbrack)</span></p>
 <p>L’espérance conditionnelle 𝔼[Y|X] est la meilleure prédiction de Y à partir de X pour l’erreur quadratique (preuve au 6.1).</p>
 <h3 id="s3-3">3.3 La loi gaussienne</h3>
-<p><strong>L’image.</strong> Mesure la taille de tous les enfants de l’école : beaucoup sont au milieu, peu sont très grands ou très petits. Le dessin fait une cloche.</p>
+<p><strong>L’image.</strong> Mesure la taille de tous les élèves de l’école : beaucoup sont au milieu, peu sont très grands ou très petits. Le dessin fait une cloche.</p>
 <p><strong>Les maths.</strong> En dimension d, avec Σ définie positive :</p>
 <p><span class="tex">\mathcal{N}(x;\mu,\Sigma) = \frac{1}{(2\pi)^{d/2}\det(\Sigma)^{1/2}}\exp\left( - \frac{1}{2}(x - \mu)^{\top}\Sigma^{- 1}(x - \mu) \right)</span></p>
 <p>Si X est gaussien, alors AX + b l’est aussi, de loi 𝒩(Aμ + b, AΣAᵀ). Si (X₁, X₂) est gaussien, la loi conditionnelle l’est encore :</p>
