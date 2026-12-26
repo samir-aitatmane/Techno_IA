@@ -109,7 +109,9 @@ Toute remarque ou correction est la bienvenue.
 - Proposer davantage d'exercices guidés.
 - Traduire la plateforme en anglais.
 
-## Composants tiers
+## Crédits
 
-- [KaTeX](https://katex.org), sous licence MIT.
-- Playwrite FR Moderne et Atkinson Hyperlegible, dont les licences figurent dans `polices/`.
+Ce projet s'appuie sur des composants libres :
+
+- [KaTeX](https://katex.org) (licence MIT), pour l'affichage des formules mathématiques.
+- Playwrite FR Moderne et Atkinson Hyperlegible (licence SIL Open Font License), pour les polices de caractères.
