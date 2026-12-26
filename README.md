@@ -1,6 +1,6 @@
 # Les maths de l'IA, pas à pas
 
-Plateforme interactive en français pour comprendre, manipuler et démontrer les mathématiques de l'intelligence artificielle, de l'intuition jusqu'au niveau master 2.
+Plateforme interactive en français pour comprendre, manipuler et démontrer les mathématiques de l'intelligence artificielle.
 
 ![Aperçu de la plateforme](img/apercu.png)
 
